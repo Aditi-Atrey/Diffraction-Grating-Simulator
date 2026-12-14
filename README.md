@@ -28,6 +28,6 @@ Where:
 ## 🚀 Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Aditi-Atrey/Diffraction-Grating-Simulator
    ```
 2. Open `index.html` in any modern web browser.
