@@ -2,7 +2,7 @@
 
 An interactive web-based physics simulation that models light dispersion through a plane transmission diffraction grating in real time.
 
-🔗 **Live Demo:** [https://github.io](https://github.io)
+🔗 **Live Demo:** [https://github.io](https://aditi-atrey.github.io/Diffraction-Grating-Simulator/)
 
 ## 🔬 Scientific Principle
 When polychromatic white light passes through a diffraction grating with slit spacing `d`, constructive interference occurs at specific diffraction angles `θ` governed by the grating equation:
