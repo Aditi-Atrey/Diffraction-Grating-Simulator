@@ -57,7 +57,7 @@ Diffraction-Grating-Simulator/
 ├── index.html      # Complete simulation UI, physics engine, and Canvas renderer
 ├── README.md       # Project documentation
 └── LICENSE         # MIT License
-
+```
 ---
 
 ## 🚀 Run Locally
@@ -65,3 +65,5 @@ Diffraction-Grating-Simulator/
    ```bash
    git clone https://github.com
 2. Open index.html in any modern web browser.
+
+
