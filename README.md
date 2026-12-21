@@ -58,6 +58,7 @@ Diffraction-Grating-Simulator/
 ├── README.md       # Project documentation
 └── LICENSE         # MIT License
 
+---
 
 ## 🚀 Run Locally
 1. Clone the repository:
