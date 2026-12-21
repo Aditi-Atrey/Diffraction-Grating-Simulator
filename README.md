@@ -2,7 +2,7 @@
 
 An interactive, two-way wave-optics simulation built with HTML5 Canvas and Vanilla JavaScript. It models polychromatic light dispersion through a plane transmission diffraction grating and calculates unknown wavelengths from measured diffraction angles in real time.
 
-🔗 **Live Demo:** [https://github.io](https://github.io)
+🔗 **Live Demo:** https://aditi-atrey.github.io/Diffraction-Grating-Simulator/
 
 ---
 
